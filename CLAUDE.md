@@ -13,6 +13,7 @@ Your task in this repository is to build and deliver a production-grade, open-so
 - **Styling:** Tailwind CSS v4 + Dark Neon / Cyber Theme (`bg-[#0A0F1E]`, accents: Cyan `#06B6D4`, Emerald `#10B981`, Purple `#8B5CF6`).
 - **Icons:** `lucide-react`.
 - **Content/Data Layer:** GitOps file-based Markdown/JSON (in `content/` directory). No heavy external database required for the public hub.
+- **Hosting & Deployment:** Netlify (`netlify.toml` + `@netlify/plugin-nextjs`), production URL `https://lexihub.tech`, auto-deploy on push to `main`.
 - **Search & Filter:** High-performance in-memory client/server search with fuzzy matching (Fuse.js or lightweight custom search) + Command Palette (`Cmd+K` / `Ctrl+K`).
 
 ---
