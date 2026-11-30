@@ -18,7 +18,7 @@
 
 [**🌐 Live hub (lexihub.tech)**](https://lexihub.tech) · [**🔌 MCP API**](https://lexihub.tech/docs/api) · [**📖 Prompt Guide 2026**](https://lexihub.tech/guide) · [**📚 Directory index**](#-curated-directory-index) · [**🚀 Deploy**](#-deploy-in-one-click) · [**🤝 Contribute**](CONTRIBUTING.md)
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Ftvt-ai-max%2Ftvt-prompt-skills-hub&project-name=lexihub&env=NEXT_PUBLIC_SITE_URL&envDescription=Public%20URL%20used%20for%20canonical%20links%2C%20sitemap%20and%20OpenGraph)
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/tvt-ai-max/tvt-prompt-skills-hub#NEXT_PUBLIC_SITE_URL=https://lexihub.tech)
 
 </div>
 
@@ -589,7 +589,7 @@ Set **`NEXT_PUBLIC_SITE_URL`** to your public URL. It is used for canonical link
 
 | Target | How |
 |---|---|
-| **Vercel** | Click the **Deploy with Vercel** button above and set `NEXT_PUBLIC_SITE_URL`. |
+| **Netlify** | Click the **Deploy to Netlify** button above and set `NEXT_PUBLIC_SITE_URL`. |
 | **Docker** | `docker build --build-arg NEXT_PUBLIC_SITE_URL=https://your.domain -t tvt-hub . && docker run -p 3000:3000 tvt-hub` (standalone Next.js server, non-root user). |
 | **Static hosting / VPS** | `NEXT_PUBLIC_SITE_URL=https://your.domain npm run build:static`, then serve `./out` with any web server. |
 | **Node.js** | `npm run build && npm start` |

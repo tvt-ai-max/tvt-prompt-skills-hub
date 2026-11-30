@@ -90,7 +90,7 @@ const PRINCIPLES: { Icon: typeof Bot; title: L; body: L }[] = [
   {
     Icon: Sparkles,
     title: { vi: 'Trang tĩnh, nhanh và rẻ', en: 'Static, fast and cheap' },
-    body: { vi: 'Mọi trang được prerender lúc build — chạy trên Vercel, VPS hay Docker.', en: 'Every page is prerendered at build time — runs on Vercel, a VPS or Docker.' },
+    body: { vi: 'Mọi trang được prerender lúc build — chạy trên Netlify, VPS hay Docker.', en: 'Every page is prerendered at build time — runs on Netlify, a VPS or Docker.' },
   },
   {
     Icon: GitBranch,
@@ -179,7 +179,7 @@ function Body({ vi, stats }: { vi: boolean; stats: HubStats }) {
         ▼
 Next.js 16 build  ──►  ${total} pages + JSON-LD + OG images · sitemap · llms.txt
         │
-        ├─► Static hosting / Docker / Vercel  ──►  Workbench · Studio · 317 Bots
+        ├─► Static hosting / Docker / Netlify  ──►  Workbench · Studio · 317 Bots
         └─► POST /api/mcp (MCP server)        ──►  Cursor · Claude · Windsurf · Antigravity`}</pre>
       </section>
 

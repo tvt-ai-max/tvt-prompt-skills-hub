@@ -155,7 +155,7 @@ export default function ApiDocsPage() {
             <p>Mọi dữ liệu cũng có sẵn dưới dạng file JSON / văn bản tĩnh, cache được qua CDN:</p>
             <RestDocs lang="vi" />
             <p>
-              Lưu ý: endpoint MCP cần server runtime (Vercel, <code>next start</code>, Docker). Bản export tĩnh (<code>npm run build:static</code>)
+              Lưu ý: endpoint MCP cần server runtime (Netlify, <code>next start</code>, Docker). Bản export tĩnh (<code>npm run build:static</code>)
               vẫn có đầy đủ REST tĩnh nhưng không có <code>/api/mcp</code>.
             </p>
           </>
@@ -186,7 +186,7 @@ export default function ApiDocsPage() {
             <p>All data is also available as static JSON / text files, cacheable on any CDN:</p>
             <RestDocs lang="en" />
             <p>
-              Note: the MCP endpoint needs a server runtime (Vercel, <code>next start</code>, Docker). The static export (
+              Note: the MCP endpoint needs a server runtime (Netlify, <code>next start</code>, Docker). The static export (
               <code>npm run build:static</code>) keeps the static REST files but has no <code>/api/mcp</code>.
             </p>
           </>

@@ -6,14 +6,14 @@ import { localeAlternates } from '@/lib/seo';
 import { REPO_URL } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: 'Self-hosting — Docker, Vercel, Cloudflare, VPS HestiaCP',
-  description: 'Tự triển khai LexiHub: Docker 1 lệnh, Vercel, Cloudflare Pages, hoặc VPS HestiaCP (static export hoặc Node.js).',
+  title: 'Self-hosting — Docker, Netlify, Cloudflare, VPS HestiaCP',
+  description: 'Tự triển khai LexiHub: Docker 1 lệnh, Netlify, Cloudflare Pages, hoặc VPS HestiaCP (static export hoặc Node.js).',
   alternates: localeAlternates('/docs/self-hosting'),
 };
 
 const SNIPPETS = {
   docker: `git clone ${REPO_URL}.git\ncd tvt-prompt-skills-hub\ndocker build --build-arg NEXT_PUBLIC_SITE_URL=https://lexihub.tech -t lexihub .\ndocker run -p 3000:3000 lexihub`,
-  vercel: `npm i -g vercel\nvercel --prod   # set NEXT_PUBLIC_SITE_URL=https://lexihub.tech in the project settings`,
+  netlify: `npm i -g netlify-cli\nnetlify deploy --prod   # set NEXT_PUBLIC_SITE_URL=https://lexihub.tech in Netlify env vars`,
   cloudflare: `NEXT_PUBLIC_SITE_URL=https://lexihub.tech npm run build:static\nnpx wrangler pages deploy out --project-name lexihub`,
   hestiaStatic: `NEXT_PUBLIC_SITE_URL=https://lexihub.tech npm run build:static\nrsync -avz --delete out/ user@vps:/home/user/web/lexihub.tech/public_html/`,
   hestiaNode: `npm ci && NEXT_PUBLIC_SITE_URL=https://lexihub.tech npm run build\nnpx pm2 start "npm start -- -p 3000" --name lexihub\n# HestiaCP: Web → Edit domain → Proxy template "nodejs" (or an nginx proxy_pass to 127.0.0.1:3000)`,
@@ -26,8 +26,8 @@ function Body({ vi }: { vi: boolean }) {
       <h1>{vi ? 'Tự triển khai Hub trong vài phút' : 'Self-host the Hub in minutes'}</h1>
       <p>
         {vi
-          ? 'Mọi trang đều được prerender. Chọn chế độ có server (Docker, Vercel, Node.js) nếu bạn cần endpoint MCP /api/mcp; chọn static export cho hosting tĩnh rẻ nhất.'
-          : 'Every page is prerendered. Choose a server mode (Docker, Vercel, Node.js) if you need the /api/mcp MCP endpoint; choose the static export for the cheapest static hosting.'}
+          ? 'Mọi trang đều được prerender. Chọn chế độ có server (Docker, Netlify, Node.js) nếu bạn cần endpoint MCP /api/mcp; chọn static export cho hosting tĩnh rẻ nhất.'
+          : 'Every page is prerendered. Choose a server mode (Docker, Netlify, Node.js) if you need the /api/mcp MCP endpoint; choose the static export for the cheapest static hosting.'}
       </p>
       <table>
         <thead>
@@ -44,7 +44,7 @@ function Body({ vi }: { vi: boolean }) {
             <td>{vi ? 'VPS bất kỳ, nội bộ doanh nghiệp' : 'Any VPS, internal deployments'}</td>
           </tr>
           <tr>
-            <td>Vercel</td>
+            <td>Netlify</td>
             <td>✅</td>
             <td>{vi ? 'Nhanh nhất, preview theo PR' : 'Fastest, per-PR previews'}</td>
           </tr>
@@ -65,11 +65,11 @@ function Body({ vi }: { vi: boolean }) {
       <p>{vi ? 'Image standalone Next.js, chạy bằng user không phải root:' : 'Standalone Next.js image running as a non-root user:'}</p>
       <CodeBlock title="Terminal" code={SNIPPETS.docker} />
 
-      <h2 id="vercel">Vercel</h2>
+      <h2 id="netlify">Netlify</h2>
       <p>
-        {vi ? 'Bấm nút Deploy with Vercel trong README, hoặc dùng CLI:' : 'Use the Deploy with Vercel button in the README, or the CLI:'}
+        {vi ? 'Bấm nút Deploy to Netlify trong README, hoặc dùng CLI:' : 'Use the Deploy to Netlify button in the README, or the CLI:'}
       </p>
-      <CodeBlock title="Terminal" code={SNIPPETS.vercel} />
+      <CodeBlock title="Terminal" code={SNIPPETS.netlify} />
 
       <h2 id="cloudflare">Cloudflare Pages</h2>
       <p>{vi ? 'Export tĩnh rồi deploy thư mục out/:' : 'Export statically, then deploy the out/ folder:'}</p>

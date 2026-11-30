@@ -114,7 +114,7 @@ export interface BoostItem {
 
 ## 4. Performance & Deployment
 - Zero server database latency via build-time static generation (`generateStaticParams`).
-- Edge-ready deployment on Vercel or VPS HestiaCP/Node.js.
+- Edge-ready deployment on Netlify or VPS HestiaCP/Node.js.
 
 ---
 
