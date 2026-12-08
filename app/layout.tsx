@@ -68,6 +68,9 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
+  verification: {
+    google: '11WLCmKOWnody-NKTc2qFy4QCHLkhVFqjxJYlcvv-7I',
+  },
 };
 
 export const viewport: Viewport = {
@@ -116,6 +119,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: LOCALE_BOOT_SCRIPT }} />
         {/* LLM & AI Discovery (llmstxt.org convention) */}
         <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Context" />
+        <link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLM Full Context" />
         <link rel="sitemap" type="application/xml" href="/sitemap.xml" title="Sitemap" />
       </head>
       <body className="min-h-dvh font-sans">
