@@ -16,9 +16,21 @@ export function Footer() {
           <a href="https://toilatung.com" className="text-muted hover:text-ink" target="_blank" rel="noreferrer">
             toilatung.com
           </a>
-          . <T k="footer.license" />
+          . <T k="footer.license" />{' '}
+          <span className="text-xs text-faint">
+            (Chủ quản: Hộ Kinh Doanh Nguyễn Thanh Tùng 1983 · MSHKD: 001083036632)
+          </span>
         </p>
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+          <Link href="/privacy" className="text-muted hover:text-ink">
+            Bảo mật (Luật 91/2025)
+          </Link>
+          <Link href="/terms" className="text-muted hover:text-ink">
+            Điều khoản
+          </Link>
+          <Link href="/privacy-request" className="text-muted hover:text-ink">
+            Quyền dữ liệu
+          </Link>
           <Link href="/docs/api" className="text-muted hover:text-ink">
             <T k="nav.docs" />
           </Link>
